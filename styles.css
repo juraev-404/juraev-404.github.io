@@ -113,3 +113,8 @@ a:focus-visible{outline-color:#777}
 .featured-demos .collection-footer .collection-link{margin:0;flex-shrink:0;color:#fff}
 @media(max-width:850px){.featured-demos .work-grid{grid-template-columns:1fr}.featured-demos .work-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}.featured-demos .work-cover{aspect-ratio:auto;min-height:200px}}
 @media(max-width:600px){.featured-demos .work-card{display:flex}.featured-demos .work-cover{aspect-ratio:1.65;min-height:0}.featured-demos .collection-footer{align-items:flex-start;flex-direction:column}}
+.featured-demos .mock-window{display:grid;grid-template-rows:auto auto auto minmax(0,1fr);gap:clamp(4px,1vw,10px);padding:4%;height:72%}
+.featured-demos .mock-bar{padding-bottom:4px}
+.featured-demos .mock-title,.featured-demos .mock-chart{margin:0}
+.featured-demos .mock-metrics i{height:clamp(12px,2.4vw,25px)}
+.featured-demos .mock-chart{height:100%;min-height:0}
