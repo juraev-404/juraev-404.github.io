@@ -99,3 +99,17 @@ a:focus-visible{outline-color:#777}
 
 /* Skills grouped by practical use; demo implementation details. */
 .skills{padding-top:90px}.skills-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.skills-grid article{min-width:0;padding:30px;border:1px solid var(--line);border-radius:22px;background:var(--card)}.skills-grid h3{margin:0 0 12px;font-size:24px;letter-spacing:-.03em}.skills-grid p,.skills-extra{color:var(--muted);line-height:1.7}.skills-grid ul{margin-top:22px;gap:8px}.skills-grid li{font-size:13px;padding:10px 14px;font-weight:500}.skills-extra{margin-top:28px}.work-stack{font:12px/1.7 monospace!important;color:#bdbdbd!important}.demo-evidence{max-width:940px;margin-top:42px;padding:28px;border:1px solid #ffffff30;border-radius:18px}.demo-evidence>p:not(.project-label){color:#c8c8c8;line-height:1.75;font-size:15px}.contact-links a{overflow-wrap:anywhere;max-width:100%}@media(max-width:650px){.skills-grid{grid-template-columns:1fr}.skills-grid article{padding:24px}.demo-evidence{padding:22px}.contact-links a{font-size:14px}.work-info>p{max-width:none}}
+
+/* Featured demos */
+.featured-demos .work-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.featured-demos .work-card{border:1px solid #ffffff24}
+.featured-demos .work-cover{aspect-ratio:1.55}
+.featured-demos .work-info{padding:22px;gap:0}
+.featured-demos .work-info>p:not(.work-type){margin-bottom:16px}
+.featured-demos .work-info .work-stack{color:#5d5d5d!important}
+.featured-demos .work-actions{margin-top:auto;flex-wrap:wrap;gap:10px 16px}
+.featured-demos .collection-footer{display:flex;align-items:center;justify-content:space-between;gap:14px 28px;border-top:1px solid #ffffff30;margin-top:30px;padding-top:20px}
+.featured-demos .collection-footer p{margin:0;color:#bdbdbd;font-size:13px;line-height:1.6}
+.featured-demos .collection-footer .collection-link{margin:0;flex-shrink:0;color:#fff}
+@media(max-width:850px){.featured-demos .work-grid{grid-template-columns:1fr}.featured-demos .work-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}.featured-demos .work-cover{aspect-ratio:auto;min-height:200px}}
+@media(max-width:600px){.featured-demos .work-card{display:flex}.featured-demos .work-cover{aspect-ratio:1.65;min-height:0}.featured-demos .collection-footer{align-items:flex-start;flex-direction:column}}
