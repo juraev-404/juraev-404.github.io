@@ -5,15 +5,15 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Хайём Джураев — Python-разработчик</title>
-<meta content="Портфолио Хайёма Джураева: веб-приложения на Python и Django, PostgreSQL и демонстрационные проекты." name="description"/>
+<meta content="Портфолио Хайёма Джураева: веб-приложения на Python и Java. Проекты Domly, Portfolio7, Timetable и веб-демо." name="description"/>
 <meta content="Хайём Джураев — Python-разработчик" property="og:title"/>
-<meta content="Веб-приложения на Python и Django: Domly, Portfolio7 и восемь веб-демо." property="og:description"/>
+<meta content="Веб-приложения на Python и Java: Domly, Portfolio7, Timetable и восемь веб-демо." property="og:description"/>
 <meta content="website" property="og:type"/>
 <link href="https://juraev-404.github.io/" rel="canonical"/>
 <meta content="#101010" name="theme-color"/>
 <link href="favicon.svg" rel="icon" type="image/svg+xml"/>
 <meta content="https://juraev-404.github.io/og.png?v=20261103b" property="og:image"/>
-<link href="styles.css?v=20261211e" rel="stylesheet"/>
+<link href="styles.css?v=20261211f" rel="stylesheet"/>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Перейти к содержимому</a>
@@ -26,12 +26,21 @@
 <div class="hero-copy">
 <p class="eyebrow"><span></span> Открыт к стажировке и junior-позициям</p>
 <h1>Хайём Джураев.<br/><em>Python-разработчик.</em></h1>
-<p class="hero-lead">Разрабатываю веб-приложения на Python и Django: от базы данных до интерфейса и развёртывания.</p>
+<p class="hero-lead">Разрабатываю веб-приложения на Python и Java: от базы данных до интерфейса и развёртывания.</p>
 <div class="hero-actions">
 <a class="button primary" href="#projects">Смотреть проекты</a><a class="button secondary" href="https://github.com/juraev-404" rel="noopener noreferrer" target="_blank">Мой GitHub</a>
 <a class="button secondary" download="" href="assets/resume-khaiyom-juraev.pdf?v=20261210">Скачать резюме · PDF ↓</a></div>
 </div>
-<aside class="hero-note"><span class="note-number">01</span><p>Основной стек</p><strong>Python · Django<br/>PostgreSQL</strong><div class="note-rule"></div><p>Москва</p></aside>
+<section class="hero-stack" id="skills" aria-labelledby="skills-title">
+<h2 id="skills-title">Стек технологий</h2>
+<dl class="stack-list">
+<div><dt>Backend</dt><dd><ul><li>Python</li><li>Django</li><li>FastAPI</li><li>Django ORM</li><li>Java</li><li>Spring Boot</li><li>asyncio</li><li>pytest</li></ul></dd></div>
+<div><dt>Базы данных</dt><dd><ul><li>PostgreSQL</li><li>SQL</li><li>PL/pgSQL</li><li>SQLite</li></ul><p>CTE, оконные функции, транзакции и триггеры</p></dd></div>
+<div><dt>Веб-интерфейсы</dt><dd><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Tailwind CSS</li></ul></dd></div>
+<div><dt>Разработка и запуск</dt><dd><ul><li>Git / GitHub</li><li>Linux</li><li>nginx</li><li>Gunicorn</li><li>systemd</li></ul></dd></div>
+<div><dt>ML · учебная практика</dt><dd><ul><li>NumPy</li><li>pandas</li><li>scikit-learn</li></ul></dd></div>
+</dl>
+</section>
 </section>
 
 <section class="projects section" id="projects">
@@ -56,6 +65,16 @@
 </div>
 <figure class="project-preview"><a href="https://portfolio7.ru/" rel="noopener noreferrer" target="_blank"><img alt="Portfolio7: главная страница справочника школьных формул" decoding="async" height="926" loading="lazy" src="assets/formulas-preview.jpg" width="1348"/></a><figcaption>Portfolio7 · справочник школьных формул</figcaption></figure>
 </article>
+<article class="project-card project-timetable">
+<div class="project-index">03</div>
+<div class="project-content">
+<p class="project-label">Школьное расписание · Java backend</p><h3>Timetable</h3>
+<p>Веб-приложение для школьного расписания. Ученик видит занятия своего класса, а администратор школы управляет расписанием и подтверждает заявки на доступ. Данные разных школ разделены.</p>
+<ul class="tags"><li>Java 21</li><li>Spring Boot</li><li>Spring Security</li><li>Thymeleaf</li></ul>
+<div class="project-actions"><a class="project-link" href="https://portfolio7.ru/java-demo/schedule" rel="noopener noreferrer" target="_blank">Открыть демо</a><a class="project-link" href="https://github.com/juraev-404/Timetable" rel="noopener noreferrer" target="_blank">Посмотреть код</a></div>
+</div>
+<figure class="project-preview"><a href="https://portfolio7.ru/java-demo/schedule" rel="noopener noreferrer" target="_blank"><img alt="Timetable: недельное расписание в кабинете ученика" decoding="async" height="926" loading="lazy" src="assets/timetable-preview.webp" width="1348"/></a><figcaption>Timetable · расписание в кабинете ученика</figcaption></figure>
+</article>
 <div class="work-collection featured-demos demo-carousel" id="web-demos">
 <div class="collection-heading"><div><p class="project-label">Веб-разработка · 8 проектов</p><h3 id="web-demos-title">Веб-демо</h3></div><div><p>Магазины, сайты услуг, лендинг и дашборд. В каждом демо можно попробовать основной сценарий.</p></div></div>
 <div class="demo-toolbar"><p id="demo-scroll-help">Листайте вправо, чтобы увидеть все 8 проектов.</p>
@@ -73,27 +92,25 @@
 <div class="collection-footer"><p>Все проекты демонстрационные: заказы и бронирования тестовые.</p><a class="collection-link" href="https://portfolio7.ru/portfolio-demos/" rel="noopener noreferrer" target="_blank">Открыть каталог демо</a></div>
 </div>
 </section><section aria-labelledby="learning-title" class="learning section" id="python-work">
-<div class="section-heading"><p class="kicker">Python · Разработка и практика</p><h2 id="learning-title">Агенты, сети и вычисления</h2></div>
+<div class="section-heading"><p class="kicker">Учебная практика</p><h2 id="learning-title">Учебные проекты и интересы</h2></div>
 <div class="learning-grid">
 <article class="learning-ai">
 <div><p class="learning-label">Направление интереса</p><h3>AI-агенты на Python</h3><p>Интересуюсь тем, как языковые модели могут использовать инструменты и данные, чтобы помогать с поиском информации и автоматизацией задач.</p></div>
 <div class="ai-topics"><p>Что мне интересно</p><ul><li>Языковые модели</li><li>Работа с данными</li><li>Автоматизация</li></ul></div>
 </article>
-<article><p class="learning-label">Учебный проект</p><h3>Асинхронный TCP-сервер</h3><p>Echo-сервер и клиент на Python. Практика сетевого взаимодействия и asyncio.</p><a class="project-link" href="https://github.com/juraev-404/asincio_server" rel="noopener noreferrer" target="_blank">Код проекта</a></article>
-<article><p class="learning-label">Учебный проект</p><h3>Многопоточный сервер</h3><p>Учебная реализация сервера для практики работы с потоками и соединениями.</p><a class="project-link" href="https://github.com/juraev-404/2_threaded_server" rel="noopener noreferrer" target="_blank">Код проекта</a></article>
-<article><p class="learning-label">Учебный проект</p><h3>Параллельные вычисления</h3><p>Программа для умножения матриц с использованием пула процессов на Python.</p><a class="project-link" href="https://github.com/juraev-404/parallelism" rel="noopener noreferrer" target="_blank">Код проекта</a></article>
+<article class="learning-projects"><p class="learning-label">Python · Сети и вычисления</p><h3>Серверы и параллельность</h3>
+<ul>
+<li><a class="project-link" href="https://github.com/juraev-404/asincio_server" rel="noopener noreferrer" target="_blank">Асинхронный TCP-сервер</a><span>Echo-сервер и клиент на asyncio</span></li>
+<li><a class="project-link" href="https://github.com/juraev-404/2_threaded_server" rel="noopener noreferrer" target="_blank">Многопоточный сервер</a><span>Потоки и обработка соединений</span></li>
+<li><a class="project-link" href="https://github.com/juraev-404/parallelism" rel="noopener noreferrer" target="_blank">Параллельные вычисления</a><span>Умножение матриц с multiprocessing</span></li>
+</ul>
+</article>
 </div>
 </section>
 <section class="about section" id="about" aria-labelledby="about-title">
 <div><p class="kicker">Обо мне</p><h2 id="about-title">Учусь через реальные задачи</h2></div>
-<div class="about-copy"><p>Я студент 3 курса направления «Программная инженерия» в Финансовом университете при Правительстве РФ. Развиваюсь в backend-разработке, проектирую модели данных, работаю с SQL и довожу идеи до работающих продуктов.</p><div class="education"><div><strong>Программная инженерия</strong><span>2024–2028 · 3 курс</span></div></div></div>
+<div class="about-copy"><p>Я студент 3 курса направления «Программная инженерия» в Финансовом университете при Правительстве РФ. Развиваюсь в backend-разработке, проектирую модели данных, работаю с SQL и довожу идеи до работающих продуктов.</p><div class="education"><div><strong>Программная инженерия</strong><span>2024–2028 · 3 курс · Москва</span></div></div></div>
 </section>
-<section aria-labelledby="skills-title" class="skills section" id="skills"><div class="section-heading"><p class="kicker">Инструменты и технологии</p><h2 id="skills-title">Стек, с которым я работаю</h2></div><div class="skills-grid">
-<article><h3>Backend</h3><p>Серверная логика, модели данных и сетевые приложения.</p><ul><li>Python</li><li>Django</li><li>Django ORM</li><li>asyncio</li><li>pytest</li></ul></article>
-<article><h3>Базы данных</h3><p>SQL: CTE, оконные функции и транзакции. PL/pgSQL: функции и триггеры.</p><ul><li>PostgreSQL</li><li>SQL</li><li>SQLite</li></ul></article>
-<article><h3>Веб-интерфейсы</h3><p>Страницы, формы и интерактивные сценарии.</p><ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></article>
-<article><h3>Разработка и запуск</h3><p>Версии кода, настройка сервера и развёртывание.</p><ul><li>Git / GitHub</li><li>Linux</li><li>nginx</li><li>gunicorn</li><li>systemd</li></ul></article>
-</div><p class="skills-extra">Учебная практика: потоки и multiprocessing; Java 21 и Spring Boot; NumPy, pandas и scikit-learn. C — базовый уровень.</p></section>
 </main>
 <footer id="contact"><p class="kicker">Профиль и проекты</p><h2>Давайте<br/><em>работать вместе.</em></h2><p class="contact-intro">Ищу стажировку или позицию Junior Python Developer. Москва. Мои проекты и исходный код доступны на GitHub.</p><div class="contact-links"><a href="https://github.com/juraev-404" rel="noopener noreferrer" target="_blank">Мой профиль на GitHub</a><a href="https://t.me/amator29" rel="noopener noreferrer" target="_blank">Telegram · @amator29</a><a href="mailto:khaiyom_juraev@icloud.com">khaiyom_juraev@icloud.com</a><a download="" href="assets/resume-khaiyom-juraev.pdf?v=20261210">Скачать резюме · PDF ↓</a></div>
 <div class="footer-bottom"><span>Хайём Джураев</span><span>Python Developer · 2026</span></div>
