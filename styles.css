@@ -204,3 +204,30 @@ a:focus-visible{outline-color:#777}
   .hero-stack { padding: 19px; border-radius: 20px; }
 }
 .learning-grid .learning-ai { align-items: stretch; }
+
+/* Add ML alongside the other learning cards without changing the hero. */
+.learning .section-heading h2 {
+  max-width: none;
+  font-size: clamp(17px, 5.2vw, 62px);
+  white-space: nowrap;
+}
+.learning-ml ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.learning-ml li {
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 13px;
+}
+.project-timetable .technical-points { color: #455369; }
+.demo-carousel .demo-toolbar { justify-content: flex-end; }
+.demo-toolbar:not(:has(.demo-controls:not([hidden]))) { display: none; }
+@media (max-width: 800px) {
+  .learning .section-heading h2 { font-size: clamp(17px, 5.55vw, 44px); }
+}
