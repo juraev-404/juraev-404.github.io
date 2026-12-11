@@ -133,3 +133,30 @@ a:focus-visible{outline-color:#777}
 .demo-carousel .mock-bars{height:100%;min-height:0}
 @media(max-width:1050px){.demo-carousel .demo-track{grid-auto-columns:calc((100% - 40px)/2.12)}}
 @media(max-width:620px){.demo-carousel .demo-track{grid-auto-columns:86%;gap:14px}.demo-carousel .work-info{padding:18px}}
+
+/* Compact, aligned editorial sections without forced line breaks. */
+.learning,.about,.skills{padding-inline:clamp(24px,5vw,100px)}
+.learning{padding-block:clamp(52px,6vw,92px) 42px}
+.about{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:start;gap:clamp(24px,6vw,90px);padding-block:34px 40px}
+.skills{padding-block:30px clamp(54px,6vw,90px)}
+.learning .section-heading,.skills .section-heading{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin:0 0 clamp(22px,3vw,38px)}
+.learning .section-heading .kicker,.skills .section-heading .kicker,.about .kicker{margin:0}
+.learning h2,.about h2,.skills h2{max-width:22ch;font-size:clamp(32px,4.2vw,62px);line-height:1.04;text-wrap:balance;overflow-wrap:anywhere}
+.about h2{max-width:16ch;margin-top:12px}
+.about-copy{min-width:0}
+.about-copy>p{max-width:62ch;margin:0 0 20px;font-size:clamp(16px,1.4vw,20px);line-height:1.65}
+.education{padding-top:16px}
+.learning-grid article,.skills-grid article{min-width:0;overflow-wrap:anywhere}
+.skills-extra{margin:20px 0 0;max-width:72ch}
+#python-work,#about,#skills{scroll-margin-top:94px}
+@media(max-width:800px){
+ .learning,.about,.skills{padding-inline:clamp(18px,5vw,38px)}
+ .learning{padding-block:42px 25px}
+ .about{grid-template-columns:minmax(0,1fr);gap:18px;padding-block:25px 27px}
+ .skills{padding-block:25px 48px}
+ .learning .section-heading,.skills .section-heading{gap:9px;margin-bottom:22px}
+ .about h2{margin-top:9px;max-width:22ch}
+ .learning-grid,.skills-grid{gap:14px}
+ .learning-grid article,.skills-grid article{padding:clamp(17px,4.8vw,25px)}
+ #python-work,#about,#skills{scroll-margin-top:128px}
+}
