@@ -246,15 +246,20 @@ a:focus-visible{outline-color:#777}
 /* The selected theme is independent of the operating system. */
 :root { color-scheme: light; }
 .button, .contact-links a, .header-cta { transition-property: opacity, transform; }
-.header-identity { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.header-identity { display: flex; align-items: center; gap: 4px; min-width: 0; }
 .theme-toggle {
-  display: inline-grid; place-items: center; flex: 0 0 auto;
+  position: relative; display: inline-grid; place-items: center; flex: 0 0 auto;
   width: 44px; height: 44px; padding: 0; border-radius: 50%;
-  border: 1px solid #ffffff3b; background: transparent; color: inherit; cursor: pointer;
+  border: 0; background: transparent; color: inherit; cursor: pointer;
 }
+.theme-toggle::before {
+  content: ""; position: absolute; inset: 7px; border-radius: 50%;
+  border: 1px solid #ffffff3b; pointer-events: none;
+}
+.theme-toggle svg { width: 16px; height: 16px; position: relative; }
 .theme-toggle[hidden], .theme-icon-sun { display: none; }
-.theme-toggle:hover { background: #ffffff19; }
-.theme-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.theme-toggle:hover::before { background: #ffffff19; }
+.theme-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: -5px; }
 :root[data-theme="dark"] .theme-icon-moon { display: none; }
 :root[data-theme="dark"] .theme-icon-sun { display: block; }
 @media (max-width: 800px) { .header-identity { grid-area: brand; } }
