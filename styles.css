@@ -243,12 +243,23 @@ a:focus-visible{outline-color:#777}
   line-height: 1.08;
 }
 
-/* Follow the device preference live without storing a separate site setting. */
+/* The selected theme is independent of the operating system. */
 :root { color-scheme: light; }
-/* Avoid a brief low-contrast flash while a system theme changes. */
 .button, .contact-links a, .header-cta { transition-property: opacity, transform; }
-@media (prefers-color-scheme: dark) {
-  :root {
+.header-identity { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.theme-toggle {
+  display: inline-grid; place-items: center; flex: 0 0 auto;
+  width: 44px; height: 44px; padding: 0; border-radius: 50%;
+  border: 1px solid #ffffff3b; background: transparent; color: inherit; cursor: pointer;
+}
+.theme-toggle[hidden], .theme-icon-sun { display: none; }
+.theme-toggle:hover { background: #ffffff19; }
+.theme-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+:root[data-theme="dark"] .theme-icon-moon { display: none; }
+:root[data-theme="dark"] .theme-icon-sun { display: block; }
+@media (max-width: 800px) { .header-identity { grid-area: brand; } }
+
+:root[data-theme="dark"] {
     color-scheme: dark;
     --paper: #121212;
     --card: #222222;
@@ -261,60 +272,61 @@ a:focus-visible{outline-color:#777}
     --dark-action-ink: #191919;
     --dark-focus: #dedede;
   }
-
-  .site-header { background: #151515; color: var(--ink); border-bottom-color: var(--line); }
-  .site-header .brand span { color: var(--green); }
-  .site-header .header-cta { border-color: #777777; }
-  .site-header .header-cta:hover { background: var(--dark-action); color: var(--dark-action-ink); border-color: var(--dark-action); }
-  .eyebrow span { background: var(--green); box-shadow: 0 0 0 5px #cecece26; }
-  .button.primary, .contact-links a, .skip-link { background: var(--dark-action); color: var(--dark-action-ink); }
-  .button.secondary { background: var(--card); border-color: #777777; }
-  .hero-note { background: var(--card); }
-
-  .projects { background: var(--dark-band); color: var(--ink); }
-  .project-card { color: var(--ink); border: 1px solid var(--line); }
-  .project-domly { background: #242424; }
-  .project-first { background: #222222; }
-  .project-timetable { background: #262626; }
-  .projects .project-card .project-label { color: #cecece; }
-  .projects .project-timetable .project-label { color: #cecece; }
-  .projects .project-card .project-index,
-  .projects .project-content > p:not(.project-label),
-  .projects .technical-points { color: var(--muted); }
-  .projects .project-card .tags li { border-color: #777777; }
-  .project-preview a { background: #303030; }
-  .project-preview figcaption { color: var(--muted); opacity: 1; }
-
-  .work-card { background: var(--card); color: var(--ink); }
-  .featured-demos .work-card,
-  .featured-demos .collection-footer,
-  .demo-evidence { border-color: var(--line); }
-  .collection-heading > div > p:not(.project-label),
-  .featured-demos .collection-footer p,
-  .featured-demos .work-info .work-stack,
-  .work-info > p:not(.work-type),
-  .work-type,
-  .collection-note,
-  .demo-evidence > p:not(.project-label) { color: var(--muted); }
-  .featured-demos .work-info .work-stack { color: var(--muted) !important; }
-  .collection-link,
-  .featured-demos .collection-footer .collection-link { color: var(--green); }
-  .work-actions a:hover, .collection-link:hover, .work-info a:hover,
-  .projects .project-link:hover, .site-header nav a:hover { opacity: 1; text-decoration: underline; }
-  .demo-carousel .demo-controls button { background: var(--card); border-color: #777777; color: var(--ink); }
-  .demo-carousel .demo-controls button:not(:disabled):hover { background: #363636; }
-  .demo-carousel .demo-track { scrollbar-color: #858585 #292929; }
-
-  .learning-grid .learning-label { color: var(--green); }
-  .learning-grid .learning-ai { background: #242424; border-color: #414141; }
-  .learning-grid .learning-ai .learning-label, .learning-grid .ai-topics p { color: #c8c8c8; }
-  .ai-topics { background: #2b2b2b; border-color: #494949; }
-  .ai-topics li { background: #373737; color: #e0e0e0; }
-
-  footer { background: var(--dark-band); }
-  footer h2 em { color: var(--green); }
-  .footer-bottom { border-color: var(--line); }
-  a:focus-visible, .site-header a:focus-visible,
-  .demo-carousel .demo-track:focus-visible,
-  .demo-carousel .demo-controls button:focus-visible { outline-color: var(--dark-focus); }
-}
+:where(:root[data-theme="dark"]) .site-header { background: #151515; color: var(--ink); border-bottom-color: var(--line); }
+:where(:root[data-theme="dark"]) .site-header .brand span { color: var(--green); }
+:where(:root[data-theme="dark"]) .site-header .header-cta { border-color: #777777; }
+:where(:root[data-theme="dark"]) .site-header .header-cta:hover { background: var(--dark-action); color: var(--dark-action-ink); border-color: var(--dark-action); }
+:where(:root[data-theme="dark"]) .eyebrow span { background: var(--green); box-shadow: 0 0 0 5px #cecece26; }
+:where(:root[data-theme="dark"]) .button.primary,
+:where(:root[data-theme="dark"]) .contact-links a,
+:where(:root[data-theme="dark"]) .skip-link { background: var(--dark-action); color: var(--dark-action-ink); }
+:where(:root[data-theme="dark"]) .button.secondary { background: var(--card); border-color: #777777; }
+:where(:root[data-theme="dark"]) .hero-note { background: var(--card); }
+:where(:root[data-theme="dark"]) .projects { background: var(--dark-band); color: var(--ink); }
+:where(:root[data-theme="dark"]) .project-card { color: var(--ink); border: 1px solid var(--line); }
+:where(:root[data-theme="dark"]) .project-domly { background: #242424; }
+:where(:root[data-theme="dark"]) .project-first { background: #222222; }
+:where(:root[data-theme="dark"]) .project-timetable { background: #262626; }
+:where(:root[data-theme="dark"]) .projects .project-card .project-label { color: #cecece; }
+:where(:root[data-theme="dark"]) .projects .project-timetable .project-label { color: #cecece; }
+:where(:root[data-theme="dark"]) .projects .project-card .project-index,
+:where(:root[data-theme="dark"]) .projects .project-content > p:not(.project-label),
+:where(:root[data-theme="dark"]) .projects .technical-points { color: var(--muted); }
+:where(:root[data-theme="dark"]) .projects .project-card .tags li { border-color: #777777; }
+:where(:root[data-theme="dark"]) .project-preview a { background: #303030; }
+:where(:root[data-theme="dark"]) .project-preview figcaption { color: var(--muted); opacity: 1; }
+:where(:root[data-theme="dark"]) .work-card { background: var(--card); color: var(--ink); }
+:where(:root[data-theme="dark"]) .featured-demos .work-card,
+:where(:root[data-theme="dark"]) .featured-demos .collection-footer,
+:where(:root[data-theme="dark"]) .demo-evidence { border-color: var(--line); }
+:where(:root[data-theme="dark"]) .collection-heading > div > p:not(.project-label),
+:where(:root[data-theme="dark"]) .featured-demos .collection-footer p,
+:where(:root[data-theme="dark"]) .featured-demos .work-info .work-stack,
+:where(:root[data-theme="dark"]) .work-info > p:not(.work-type),
+:where(:root[data-theme="dark"]) .work-type,
+:where(:root[data-theme="dark"]) .collection-note,
+:where(:root[data-theme="dark"]) .demo-evidence > p:not(.project-label) { color: var(--muted); }
+:where(:root[data-theme="dark"]) .featured-demos .work-info .work-stack { color: var(--muted) !important; }
+:where(:root[data-theme="dark"]) .collection-link,
+:where(:root[data-theme="dark"]) .featured-demos .collection-footer .collection-link { color: var(--green); }
+:where(:root[data-theme="dark"]) .work-actions a:hover,
+:where(:root[data-theme="dark"]) .collection-link:hover,
+:where(:root[data-theme="dark"]) .work-info a:hover,
+:where(:root[data-theme="dark"]) .projects .project-link:hover,
+:where(:root[data-theme="dark"]) .site-header nav a:hover { opacity: 1; text-decoration: underline; }
+:where(:root[data-theme="dark"]) .demo-carousel .demo-controls button { background: var(--card); border-color: #777777; color: var(--ink); }
+:where(:root[data-theme="dark"]) .demo-carousel .demo-controls button:not(:disabled):hover { background: #363636; }
+:where(:root[data-theme="dark"]) .demo-carousel .demo-track { scrollbar-color: #858585 #292929; }
+:where(:root[data-theme="dark"]) .learning-grid .learning-label { color: var(--green); }
+:where(:root[data-theme="dark"]) .learning-grid .learning-ai { background: #242424; border-color: #414141; }
+:where(:root[data-theme="dark"]) .learning-grid .learning-ai .learning-label,
+:where(:root[data-theme="dark"]) .learning-grid .ai-topics p { color: #c8c8c8; }
+:where(:root[data-theme="dark"]) .ai-topics { background: #2b2b2b; border-color: #494949; }
+:where(:root[data-theme="dark"]) .ai-topics li { background: #373737; color: #e0e0e0; }
+:where(:root[data-theme="dark"]) footer { background: var(--dark-band); }
+:where(:root[data-theme="dark"]) footer h2 em { color: var(--green); }
+:where(:root[data-theme="dark"]) .footer-bottom { border-color: var(--line); }
+:where(:root[data-theme="dark"]) a:focus-visible,
+:where(:root[data-theme="dark"]) .site-header a:focus-visible,
+:where(:root[data-theme="dark"]) .demo-carousel .demo-track:focus-visible,
+:where(:root[data-theme="dark"]) .demo-carousel .demo-controls button:focus-visible { outline-color: var(--dark-focus); }
