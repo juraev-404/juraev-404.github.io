@@ -250,39 +250,39 @@ a:focus-visible{outline-color:#777}
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    --paper: #20282b;
-    --card: #2a3438;
-    --ink: #e7e5df;
-    --muted: #b6c1bd;
-    --green: #aed2c2;
-    --line: #465456;
-    --dark-band: #242d30;
-    --dark-action: #a9cdbe;
-    --dark-action-ink: #202f2b;
-    --dark-focus: #c3ded3;
+    --paper: #121212;
+    --card: #222222;
+    --ink: #e5e5e5;
+    --muted: #b7b7b7;
+    --green: #cecece;
+    --line: #3e3e3e;
+    --dark-band: #181818;
+    --dark-action: #cccccc;
+    --dark-action-ink: #191919;
+    --dark-focus: #dedede;
   }
 
-  .site-header { background: #222b2e; color: var(--ink); border-bottom-color: var(--line); }
+  .site-header { background: #151515; color: var(--ink); border-bottom-color: var(--line); }
   .site-header .brand span { color: var(--green); }
-  .site-header .header-cta { border-color: #708480; }
+  .site-header .header-cta { border-color: #777777; }
   .site-header .header-cta:hover { background: var(--dark-action); color: var(--dark-action-ink); border-color: var(--dark-action); }
-  .eyebrow span { background: var(--green); box-shadow: 0 0 0 5px #aed2c229; }
+  .eyebrow span { background: var(--green); box-shadow: 0 0 0 5px #cecece26; }
   .button.primary, .contact-links a, .skip-link { background: var(--dark-action); color: var(--dark-action-ink); }
-  .button.secondary { background: var(--card); border-color: #708480; }
+  .button.secondary { background: var(--card); border-color: #777777; }
   .hero-note { background: var(--card); }
 
   .projects { background: var(--dark-band); color: var(--ink); }
   .project-card { color: var(--ink); border: 1px solid var(--line); }
-  .project-domly { background: #2c3a36; }
-  .project-first { background: #2e393c; }
-  .project-timetable { background: #2e3844; }
-  .projects .project-card .project-label { color: #b4d7c8; }
-  .projects .project-timetable .project-label { color: #bdcfe5; }
+  .project-domly { background: #242424; }
+  .project-first { background: #222222; }
+  .project-timetable { background: #262626; }
+  .projects .project-card .project-label { color: #cecece; }
+  .projects .project-timetable .project-label { color: #cecece; }
   .projects .project-card .project-index,
   .projects .project-content > p:not(.project-label),
   .projects .technical-points { color: var(--muted); }
-  .projects .project-card .tags li { border-color: #708480; }
-  .project-preview a { background: #344247; }
+  .projects .project-card .tags li { border-color: #777777; }
+  .project-preview a { background: #303030; }
   .project-preview figcaption { color: var(--muted); opacity: 1; }
 
   .work-card { background: var(--card); color: var(--ink); }
@@ -301,15 +301,15 @@ a:focus-visible{outline-color:#777}
   .featured-demos .collection-footer .collection-link { color: var(--green); }
   .work-actions a:hover, .collection-link:hover, .work-info a:hover,
   .projects .project-link:hover, .site-header nav a:hover { opacity: 1; text-decoration: underline; }
-  .demo-carousel .demo-controls button { background: var(--card); border-color: #708480; color: var(--ink); }
-  .demo-carousel .demo-controls button:not(:disabled):hover { background: #38484a; }
-  .demo-carousel .demo-track { scrollbar-color: #819591 #303c3f; }
+  .demo-carousel .demo-controls button { background: var(--card); border-color: #777777; color: var(--ink); }
+  .demo-carousel .demo-controls button:not(:disabled):hover { background: #363636; }
+  .demo-carousel .demo-track { scrollbar-color: #858585 #292929; }
 
   .learning-grid .learning-label { color: var(--green); }
-  .learning-grid .learning-ai { background: #303343; border-color: #50546b; }
-  .learning-grid .learning-ai .learning-label, .learning-grid .ai-topics p { color: #cec4e4; }
-  .ai-topics { background: #383b4c; border-color: #555b70; }
-  .ai-topics li { background: #484b62; color: #e7e1ef; }
+  .learning-grid .learning-ai { background: #242424; border-color: #414141; }
+  .learning-grid .learning-ai .learning-label, .learning-grid .ai-topics p { color: #c8c8c8; }
+  .ai-topics { background: #2b2b2b; border-color: #494949; }
+  .ai-topics li { background: #373737; color: #e0e0e0; }
 
   footer { background: var(--dark-band); }
   footer h2 em { color: var(--green); }
