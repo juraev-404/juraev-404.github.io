@@ -231,3 +231,14 @@ a:focus-visible{outline-color:#777}
 @media (max-width: 800px) {
   .learning .section-heading h2 { font-size: clamp(17px, 5.55vw, 44px); }
 }
+
+/* Projects: align the title with the cards and keep the header compact. */
+.projects .projects-heading {
+  display: block;
+  margin: 0 0 clamp(22px, 3vw, 40px);
+}
+.projects .projects-heading h2 {
+  margin: 0;
+  font-size: clamp(29px, 4.4vw, 64px);
+  line-height: 1.08;
+}
